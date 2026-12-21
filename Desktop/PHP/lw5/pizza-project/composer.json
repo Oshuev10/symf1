@@ -1,0 +1,18 @@
+{
+    "name": "vanya/pizza-project",
+    "description": "Пример использования библиотеки danil/pizza-library",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "danil/pizza-library": "*"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../pizza-library",
+            "options": {
+                "symlink": false
+            }
+        }
+    ]
+}

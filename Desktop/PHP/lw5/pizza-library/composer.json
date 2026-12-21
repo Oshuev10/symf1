@@ -1,0 +1,27 @@
+{
+    "name": "vanya/pizza-library",
+    "description": "Библиотека для пиццерии: классы пиццы и магазина пиццы",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.10",
+        "squizlabs/php_codesniffer": "^3.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pizzeria\\": "src/"
+        }
+    },
+    "scripts": {
+        "phpstan": "phpstan analyse --no-progress",
+        "phpcs": "phpcs",
+        "phpcbf": "phpcbf",
+        "check": [
+            "@phpstan",
+            "@phpcs"
+        ]
+    }
+}

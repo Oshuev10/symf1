@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ movie.title }}</title>
+    <style>
+        .btn { display: inline-block; margin-top: 20px; padding: 6px 12px; background: #555; color: #fff; text-decoration: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>{{ movie.title }}</h1>
+
+    <p><strong>Год выпуска:</strong> {{ movie.year }}</p>
+
+    <h3>Описание</h3>
+    <p>{{ movie.description }}</p>
+
+    <a class="btn" href="{{ path('movie_index') }}">← Назад к списку фильмов</a>
+</body>
+</html>
